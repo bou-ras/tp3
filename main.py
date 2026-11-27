@@ -98,3 +98,6 @@ def remove(item_id: int) -> dict:
         raise HTTPException(status_code=404, detail="Item not found")
     del items[item_id]
     return {"deleted": item_id, "developer": "Dev1"}
+@app.get("/soustraction")
+def soustraction(a: int, b: int):
+    return {"resultat": a - b}
