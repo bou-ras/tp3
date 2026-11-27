@@ -1,7 +1,7 @@
 """Tests unitaires de l'API."""
-import main
 from fastapi.testclient import TestClient
 
+import main
 client = TestClient(main.app)
 
 
